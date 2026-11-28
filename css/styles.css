@@ -136,7 +136,7 @@ html::-webkit-scrollbar-corner {
 
 .nav-links {
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     gap: 4px;
     align-items: center;
     list-style: none;
@@ -183,6 +183,7 @@ html::-webkit-scrollbar-corner {
     background: transparent;
     border: none;
     padding: 8px 12px;
+    margin: 3px;
     font-size: 14px;
     font-weight: 500;
     color: var(--text-soft);
