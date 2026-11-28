@@ -2,6 +2,7 @@ export const translations = {
 
     'nav_home':        { ru: 'Главная',              en: 'Home',               sah: 'Сүрүн' },
     'nav_district':    { ru: 'О районе',             en: 'About District',     sah: 'Улуус туһунан' },
+    'nav_pokrovsk':    { ru: 'Покровск',             en: 'Pokrovsk',     sah: 'Покровск' },
     'nav_attractions': { ru: 'Достопримечательности', en: 'Attractions',        sah: 'Кэрэхсэбиллээх сирдэр' },
     'nav_tours':       { ru: 'Туры',              en: 'Tours',         sah: 'Турдар' },
     'nav_stay':        { ru: 'Где остановиться',     en: 'Where to Stay',      sah: 'Ханна тохтуурга' },
@@ -113,6 +114,100 @@ export const translations = {
         ru: 'Большая часть жителей — горожане. В административном центре, Покровске, живёт примерно 11 900 человек, ещё около 5 200 — в посёлке Мохсоголлох. Остальные — в сельских населённых пунктах (всего в улусе 29 населённых пунктов). По данным Росстата, на 1 января 2025 года в Хангаласском улусе проживало 34 190 человек.',
         en: 'Most residents are urban dwellers. About 11,900 people live in the administrative center, Pokrovsk, and about 5,200 more — in the village of Moksogollokh. The rest live in rural settlements (29 settlements in total in the district). According to Rosstat, as of January 1, 2025, 34,190 people lived in Khangalassky District.',
         sah: 'Олохтоохтор үксүлэрэ — куорат дьоно. Административнай киин Покровскайга 11 900-ча киһи олорор, Мохсоголлох бөһүөлэккэ — 5 200-ча киһи. Хаалбыттара — тыа нэһилиэнньэлээх пууннарга (улууска барыта 29 нэһилиэнньэлээх пуун). Росстат дааннайынан, 2025 сыл тохсунньу 1 күнүгэр Хаҥалас улууһугар 34 190 киһи олорбут.'
+    },
+
+    //POKROVSK
+
+    'pokrovsk_title':    { ru: 'Город Покровск', en: 'Pokrovsk Town', sah: 'Покровскай куорат' },
+
+    'pokrovsk_geo_title': { ru: '📍 Общая информация и география', en: '📍 General information and geography',  sah: '📍 Уопсай информация уонна география' },
+    'pokrovsk_geo_text':  { 
+        ru: `•	<b>Статус и расположение:</b> Административный центр Хангаласского улуса, расположен на левом берегу реки Лены.
+        <br>•	<b>Расстояние до Якутска:</b> Около 76 км по автомобильной трассе, что делает город удобной базой для однодневных поездок.
+        <br>•	<b>Население:</b> Примерно 12 000 человек (по данным на 2023 год).
+        <br>•	<b>Климат:</b> Резко континентальный. Стоит указать средние температуры (январь −40°C, июль +19°C), так как это важная часть туристического опыта.
+        <br>•	<b>Краткое описание:</b> Позиционировать Покровск не просто как транзитный пункт, а как «ворота в Якутию» с аутентичной атмосферой и богатой историей.
+    `, 
+        en: `•	<b>Status and Location:</b> The administrative center of the Khangalassky District, situated on the left bank of the Lena River. 
+        <br>•	<b>Distance from Yakutsk:</b> Approximately 76 km by road, making the town a convenient base for day trips. 
+        <br>•	<b>Population:</b> About 12,000 people (as of 2023). 
+        <br>•	<b>Climate:</b> Sharply continental. It is worth noting the average temperatures (January: −40°C, July: +19°C), as this is an essential aspect of the visitor experience. 
+        <br>•	<b>Brief Description:</b> Pokrovsk should be presented not merely as a transit point, but as a "gateway to Yakutia," characterized by an authentic atmosphere and a rich history.`,
+        sah: `• <b>Статус и расположение:</b> Лена өрүс хаҥас кытылыгар сытар Хангаласскай улууһун административнай киинэ.
+        <br>• <b>Растояние до Якутска:</b> Около 76 км по дороге, что делает город удобной базы для дневных поездок.
+        <br>• <b>Нэһилиэнньэтин ахсаана:</b> 12 000 кэриҥэ киһи (2023 сыллааҕы туругунан).
+        <br>• <b>Климат:</b> Кытаанах континентальнай. Орто температураны (атырдьах ыйа -40°C, олунньу +19°C) бэлиэтиир тоҕоостоох, тоҕо диэтэххэ бу туристическай опыт улахан суолталаах.
+        <br>• <b>Краткое описание:</b> Позицируйте Покровск не только как транзитный пункт, а как «ворота в Якутию» с аутентичной атмосферой и богатой историей.` },
+
+    'pokrovsk_history_title': { ru: '🏛️ История и культура', en: '🏛️ History and Culture', sah: '🏛️ История и культура' },
+    'pokrovsk_history_text': {
+        ru: `Покровск имеет глубокие исторические корни.
+        <br>•	<b>Дата основания:</b> 1682 год. Изначально — укрепление Караульный мыс и Покровская пустынь.
+        <br>•	<b>Происхождение названия:</b> Связано с праздником Покрова Пресвятой Богородицы. По преданию, важная битва прошла именно в этот день.
+        <br>•	<b>Ключевые исторические вехи:</b> Преобразование пустыни в монастырь (1720-е), статус села, а затем и города (1997).
+        <br>•	<b>Известные личности:</b> Упоминание о ссылке Серго Орджоникидзе в 1916–1917 годах, которое отражено в названии улицы и музея.
+`,
+        en: `Pokrovsk has deep historical roots. 
+        <br>•	<b>Date of foundation:</b> 1682. Originally, it consisted of the Karaulny Mys (Watchman’s Cape) fortification and the Pokrovskaya Hermitage. 
+        <br>•	<b>Origin of the name:</b> It is linked to the Feast of the Intercession of the Most Holy Theotokos (Pokrov). According to legend, a significant battle took place on this very day. 
+        <br>•	<b>Key historical milestones:</b> The transformation of the hermitage into a monastery (1720s), its status as a village, and later its designation as a town (1997). 
+        <br>•	<b>Notable figures:</b> Sergo Ordzhonikidze was exiled here in 1916–1917; this is commemorated in the name of a local street and a museum.`,
+        sah: `Покровскай дириҥ историческай силистээх-мутуктаах.
+        <br>• <b>Төрүллүбүт күнэ:</b> 1682. Бастаан Караульнай Мыс уонна Покровскай Эрмитаж бөҕөргөтүүтэ.
+        <br>• <b>Аат төрүтэ:</b> Ытык Таҥара Ытыктабылын бырааһынньыгын кытта сибээстээх. Остуоруйаҕа этиллэринэн, бу күн улахан суолталаах кыргыһыы буолбут.
+        <br>• <b>Сүрүн историческай түгэннэр:</b> Эрмитаж манастыырга кубулуйуута (1720-с сыллар), дэриэбинэ статуһугар үрдээһинэ, онтон куорат статуһугар үрдээһинэ (1997).
+        <br>• <b>Бэлиэ дьон:</b> Серго Орджоникидзе 1916–1917 сылларга эмиграциятыгар сылдьыбыта ахтыллар, уулусса уонна музей аатыгар көстөр.`
+    },
+
+    'pokrovsk_sights_title': { ru: '🎯 Главные достопримечательности и объекты показа', en: '🎯 Main attractions and sights', sah: '🎯 Сүрүн кэрэхсэбиллээх сирдэр уонна кэрэхсэбиллээх сирдэр' },
+    'pokrovsk_sights_text': {
+        ru: `•	<b>Набережная города:</b> 502 метра благоустроенной территории на высоком берегу Лены. Здесь находится крупнейший в Якутии скейт-парк (роллердром), воркаут-площадки и зоны отдыха. Отсюда открывается отличный вид на реку и ледоход.
+        <br>•	<b>Хангаласский краеведческий музей им. Г. В. Ксенофонтова:</b> Один из лучших районных музеев республики с экспозицией о природе, истории и этнографии улуса.
+        <br>•	<b>Картинная галерея им. Н. М. Засимова:</b> Знакомит с местным изобразительным искусством и северными пейзажами.
+        <br>•	<b>Дом-музей Серго Орджоникидзе:</b> Памятник деревянного зодчества и объект культурного наследия федерального значения.
+        <br>•	<b>Арт-объекты и памятники:</b> Арт-объект «Трилобит» и камень с отпечатками археоциатов, которые отсылают к древней геологии региона. Мемориал «Курган Славы» и памятник первому президенту Республики Саха (Якутии) М. Е. Николаеву.
+        <br>•	<b>Церковь Покрова Пресвятой Богородицы:</b> Действующий православный храм, связанный с историей основания города.
+`,
+        en: `•	<b>City Embankment:</b> A 502-meter landscaped area situated on the high bank of the Lena River. It features the largest skate park (roller rink) in Yakutia, as well as workout areas and recreational zones. It offers an excellent view of the river and the spring ice drift.
+        <br>•	<b>G. V. Ksenofontov Khangalassky Local History Museum:</b> One of the best district museums in the republic, featuring exhibits on the nature, history, and ethnography of the *ulus* (district). 
+        <br>•	<b>N. M. Zasimov Art Gallery:</b> Showcases local fine art and landscapes of the North. 
+        <br>•	<b>Sergo Ordzhonikidze House-Museum:</b> A fine example of wooden architecture and a designated cultural heritage site of federal significance. 
+        <br>•	<b>Art Installations and Monuments:</b> The "Trilobite" art installation and a stone bearing imprints of archaeocyathids—remnants of the region’s ancient geological past. Also includes the "Kurgan of Glory" (Mound of Glory) memorial and a monument to M. E. Nikolayev, the first President of the Republic of Sakha (Yakutia). 
+        <br>•	<b>Church of the Intercession of the Holy Virgin:</b> An active Orthodox church with historical ties to the founding of the city.`,
+        sah: `• <b>Куорат набережнайа:</b> Лена өрүс үрдүк кытылыгар 502 миэтэрэ усталаах благоустроеннай сир. Манна Якутии крупнейший скейт-парк (роллердром) баар, тренировочнай зоналар уонна сынньанар сирдэр бааллар. Мантан өрүс уонна муус ууларын үчүгэй көрүҥнэрэ көстөллөр.
+        <br>• <b>Хангаласскай аатынан Г.В. Ксенофонтов:</b> Өрөспүүбүлүкэ биир бастыҥ оройуоннааҕы мусуойа, улуус айылҕатын, историятын, этнографиятын быыстапкалаах.
+        <br>• <b>Н.М. Засимов аатынан художественнай галерея:</b> Олохтоох уус-уран искусствоны уонна хотугу пейзажтары билиһиннэрэр.
+        <br>• <b>Серго Орджоникидзе дьиэтин мусуойа:</b> Мас архитектура пааматынньыга уонна федеральнай суолталаах культурнай нэһилиэстибэ.
+        <br>• <b>Уус-уран эбийиэктэр уонна пааматынньыктар:</b> "Трилобит" уус-уран эбийиэк уонна регион былыргы геологиятыгар сыһыаннаах археоциатид бэлиэлээх таас. «Курган Славы» мемориал и памятник первого президента Республики Саха (Якутия), М.Е.Николаева.
+        <br>• <b>Айыы Таҥара Покровын таҥара дьиэтэ:</b> Куорат төрүттэммитин кытта сибээстээх үлэлиир православнай таҥара дьиэтэ.`
+    },
+
+    'pokrovsk_transport_title': { ru: '🗺️ Логистика и транспорт', en: '🗺️ Logistics and Transport', sah: '🗺️ Логистика уонна транспорт' },
+    'pokrovsk_transport_text': {
+        ru: `•	<b>Как добраться из Якутска:</b> На личном автомобиле, такси (700 рублей) и рейсовый автобус (маршрут №201, стоимость 300 рублей).
+        <br>•	<b>Сезонная логистика:</b> Ледовые переправы Покровск — Кердем, Мохсоголлох-Качикатцы, Покровск – Тит-Эбя (Жемкон I), Батамай – Лабыдьа», «Булгунняхтах – Тойон-Ары», «Тит-Ары – Чкалов», а в межсезонье сообщение может прерываться.
+        <br>•	<b>Передвижение по городу:</b> Центр компактен, основные объекты находятся в пешей доступности.
+`,
+        en: `•	<b>How to get there from Yakutsk:</b> By private car, taxi (700 rubles), or scheduled bus (route No. 201, fare 300 rubles). 
+        <br>•	<b>Seasonal logistics:</b> Ice crossings operate along the following routes: Pokrovsk–Kerdem, Mokhsogollokh–Kachikattsy, Pokrovsk–Tit-Ebya (Zhemkon I), Batamay–Labydya, Bulgunnyakhtakh–Toyon-Ary, and Tit-Ary–Chkalov; however, transport links may be interrupted during the transitional seasons (when ice is forming or breaking up). 
+        <br>•	<b>Getting around town:</b> The town center is compact, and key points of interest are within walking distance.`,
+        sah: `• <b>Дьокуускайтан хайдах тиийиэххэ сөбүй:</b> Массыынанан, таксинан (700 солк.), уонна үгэс буолбут оптуобуһунан (маршрут №201, сыаната 300 солк.).
+        <br>• <b>Сезоннай логистика:</b> Покровскай - Кэрдэм, Мохсоҕоллоох-Качикатцы, Покровскай - Тит-Эбя (Жемкон I), Батамай - Лабыдьа, Булгунньахтаах - Тойон-Арыы, Тит-Арыы - Чкалов; сезоҥҥа сулууспа тохтотуллуон сөп.
+        <br>• <b>Куорат устун сылдьыы:</b> Куорат киинэ кыра, уонна сүрүн кэрэхсэбиллээх сирдэр сатыы тиийиэххэ сөп..`
+    },
+
+    'pokrovsk_events_title': { ru: '🎉 События и активности', en: '🎉 Events and activities', sah: '🎉 Тэрээһиннэр уонна дьарыктар' },
+    'pokrovsk_events_text': {
+        ru: `•	<b>Скейт-парк и роллердром:</b> Крупнейший в Якутии, привлекает молодежь даже из столицы.
+        <br>•	<b>Наблюдение за ледоходом:</b> Уникальное зрелище, которое лучше всего наблюдать с городской набережной.
+        <br>•	<b>Событийный туризм:</b> Покровск станет основной площадкой для спортивных соревнований «Игры Манчаары»-2029, и это важно для планирования поездок в эти даты.
+`,
+        en: `•	<b>Skate park and roller rink:</b> The largest in Yakutia, it attracts young people even from the capital. 
+        <br>•	<b>Ice drift viewing:</b> A unique spectacle best observed from the city embankment. 
+        <br>•	<b>Event tourism:</b> Pokrovsk will serve as the primary venue for the 2029 "Manchaary Games" (a major sports competition)—an important detail to keep in mind when planning trips during that period.`,
+        sah: `• Скейт-парк и роллердром: Самый большой в Якутии, привлекает молодежи даже из столицы.
+        <br>• Муус уутун көрүү: Куорат кытылыттан ордук үчүгэйдик көстөр ураты көстүү.
+        <br>• Тэрээһин туризма: Покровскай 2029 сыллааҕы Манчаары Оонньууларын сүрүн сиринэн буолуоҕа, бу күннэргэ айаннары былаанныырга улахан суолталаах.`
     },
 
     //ATTRACT

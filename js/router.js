@@ -3,6 +3,7 @@ import { updateNavigation } from './i18n.js';
 
 import { renderHomePage } from './pages/home.js';
 import { renderDistrictPage } from './pages/district.js';
+import { renderPokrovskPage } from './pages/pokrovsk.js';
 
 import { renderAttractionsPage, renderAttractionDetail } from './pages/attractions.js';
 
@@ -19,6 +20,7 @@ import { renderAudioPage } from './pages/audioguide.js';
 const pagesData = {
     home: renderHomePage,
     district: renderDistrictPage,
+    pokrovsk: renderPokrovskPage,
     map: renderMapPage,
     contacts: renderContactsPage,
     audio: renderAudioPage,
