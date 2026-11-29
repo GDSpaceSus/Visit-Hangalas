@@ -2228,9 +2228,6 @@ export const translations = {
 
     'eat_desc_label':    { ru: 'Описание',     en: 'Description',       sah: 'Ойуулааһын' },
     'eat_address_label': { ru: 'Адрес',        en: 'Address',           sah: 'Аадырыс' },
-    'eat_cuisine_author':        { ru: 'Авторская',     en: "Author's",      sah: 'Ааптарскай' },
-    'eat_cuisine_confectionery': { ru: 'Кондитерская',  en: 'Confectionery', sah: 'Кондитерскай' },
-    'eat_cuisine_korean':        { ru: 'Корейская',     en: 'Korean',        sah: 'Корейскай' },
     'eat_hours':        { ru: 'Часы работы',     en: 'Working hours',        sah: 'Үлэлиир бириэмэтэ' },
     'eat_contacts':        { ru: 'Контакты',     en: 'Contacts',        sah: 'Ситим' },
     'eat_cuisine':        { ru: 'Кухня',     en: 'Cuisine',        sah: 'Кухня' },
@@ -2238,17 +2235,344 @@ export const translations = {
     'eat_title':    { ru: 'Где поесть',       en: 'Where to Eat', sah: 'Ханна аһыырга' },
     'eat_subtitle': { ru: 'Кафе и рестораны', en: 'Cafes',        sah: 'Кафелар' },
 
+    // EAT ORTO
+
     'eat_orto_doidu':      { ru: 'Орто Дойду',   en: 'Orto Doidu',     sah: 'Орто Дойду' },
-    'eat_orto_doidu_desc': { ru: 'Авторские блюда.', en: "Author's dishes.", sah: 'Ааптарскай ас.' },
-    'eat_orto_doidu_desc_full': 
+    
+    'eat_orto_doidu_desc': 
     { 
-        ru: 'Ресторан авторской якутской кухни. В меню — блюда из местных продуктов: строганина, жеребятина, кобылье молоко, дикоросы. Интерьер в национальном стиле.', 
-        en: "A restaurant featuring original Yakut cuisine. The menu offers dishes made from local ingredients, such as *stroganina* (thinly shaved frozen fish), foal meat, mare’s milk, and wild-foraged plants. The interior is designed in a traditional national style.", 
-        sah: 'Ресторан, специализирующийся на якутской кухне. Менюҕа олохтоох ингредиеннэртэн оҥоһуллубут аһылыктар бааллар: строганина, сылгы этин, сылгы үүтүн уонна дьиикэй хортуоппуйу. Ис өттө үгэс буолбут истиилинэн киэргэтиллибит.' 
+        ru: 'Ресторан находится на территории туристического комплекса «Орто Дойду» на 45 м км трассы «Лена». ',
+        en: 'The restaurant is located on the premises of the "Orto Doydu" tourist complex, at the 45th kilometer of the "Lena" highway.',
+        sah: 'Ресторан находится на территории туристического комплекса «Орто Дойду», на 45 километре «Лена» трасса.'
     },
-    'eat_orto_doidu_address': { ru: 'Покровское шоссе 49 километр, 1', en: "Pokrovskoe Highway, 49th kilometer, 1", sah: 'Покровское шоссе 49 километр, 1' },
-    'eat_orto_doidu_hours': { ru: 'Ежедневно с 8:00 до 23:00', en: "Every day from 8:00 to 23:00", sah: 'Күн аайы 8:00 чаастан 23:00 чааска диэри' },
-    'eat_orto_doidu_kitchen': { ru: 'Авторская якутская', en: "Author's dishes.", sah: 'Ааптарскай ас.' },
+    
+    'eat_orto_doidu_address': 
+    { 
+        ru: 'Республика Саха (Якутия), Хангаласский улус, с. Октёмцы, Покровское шоссе, 49-й км, 1', 
+        en: 'Republic of Sakha (Yakutia), Khangalas district, s. Oktyomtsy, Pokrovskoe highway, 49th km, 1', 
+        sah: 'Республика Саха (Якутия), Хангаласский улус, с. Октёмцы, Покровское шоссе, 49-й км, 1' 
+    },
+    
+    'eat_orto_doidu_hours': 
+    {
+        ru: 'Ежедневно с 8:00 до 23:00<br>Пятница–суббота: с 12:00 до 23:00',
+        en: "Daily from 8:00 to 23:00<br>Friday–Saturday: from 12:00 to 23:00",
+        sah: 'Күн аайы 8:00 чаастан 23:00 чааска диэри<br>Бээтинсэттэн субуотаҕа диэри: 12:00 чаастан 23:00 чааска диэри'
+    },
+
+    'eat_orto_doidu_contacts': 
+    {
+        ru: '+7 (924) 663 67 77 (доб. «Ресторан»)<br>Сайт: ecoparkortodoydu.com',
+        en: '+7 (924) 663 67 77 (ext. "Restaurant")<br>Website: ecoparkortodoydu.com',
+        sah: '+7 (924) 663 67 77 (доб. "Ресторан")<br>Сайт: ecoparkortodoydu.com'
+    },
+    
+    'eat_orto_doidu_kitchen': 
+    { 
+        ru: 'Северная и якутская кухня с акцентом на локальные продукты: оленина, жеребятина, рыба из Лены (нельма, муксун, чир). Часто подают традиционные блюда в современной подаче, чтобы вкус был понятен и гостям из других регионов.', 
+        en: "Northern and Yakutian cuisine, with an emphasis on local ingredients such as venison, foal meat, and fish from the Lena River (nelma, muksun, and chir). Traditional dishes are often presented with a modern twist, making the flavors accessible to guests from other regions.", 
+        sah: 'Северная и якутская кухня, с акцентом на местных ингредиентах, таких как олень, мясо жеребца и рыба из реки Лены (нельма, муксун, и чир). Үгэс буолбут аһылыктары аныгы ньыманан оҥороллор, онон амтаннара атын регионнартан кэлбит ыалдьыттарга сөптөөх буолар.' 
+    },
+
+    // EAT TEKHTUR
+
+    'eat_tekhtur':      { ru: 'Кафе «Техтюр»',   en: 'Café "Tekhtyur"',     sah: 'Кафе «Техтюр»' },
+    
+    'eat_tekhtur_desc': 
+    { 
+        ru: 'Кафе «Техтюр»: уютная остановка по дороге к главным достопримечательностям. С домашней и северной кухней.',
+        en: 'Café "Tekhtyur": a cozy stop on the way to major attractions. Featuring home-style and Northern cuisine.',
+        sah: 'Кафе «Техтюр»: уютная остановка на пути к основным достопримечательностям. Дьиэҕэ оҥоһуллубут уонна хотугу кухняны көрдөрөр.'
+    },
+    
+    'eat_tekhtur_address': 
+    { 
+        ru: 'Покровское шоссе, 46 км.', 
+        en: 'Pokrovskoye Highway, 46th km.', 
+        sah: 'Покровское шоссе, 46 км.' 
+    },
+    
+    'eat_tekhtur_hours': 
+    {
+        ru: 'Ежедневно с 08:00 до 19:00.',
+        en: "Daily from 08:00 to 19:00.",
+        sah: 'Күн аайы 08:00 чаастан 19:00 чааска диэри.'
+    },
+
+    'eat_tekhtur_contacts': 
+    {
+        ru: '+7 (4112) 25-15-07; +7 (924) 765-15-07',
+        en: '+7 (4112) 25-15-07; +7 (924) 765-15-07',
+        sah: '+7 (4112) 25-15-07; +7 (924) 765-15-07'
+    },
+    
+    'eat_tekhtur_kitchen': 
+    { 
+        ru: 'Кафе с домашней и северной кухней.', 
+        en: 'A café featuring home-style and Northern cuisine.', 
+        sah: 'Дьиэҕэ оҥоһуллубут уонна хотугу кухнялаах кафе.' 
+    },
+
+    // EAT EXPRESS
+
+    'eat_express':      { ru: 'Кафе-Экспресс',   en: 'Café-Express',     sah: 'Кафе-Экспресс' },
+    
+    'eat_express_desc': 
+    { 
+        ru: 'Придорожное уютное кафе для тех, кто ценит скорость и сытные блюда без лишней суеты.',
+        en: 'A cozy roadside café for those who value speed and hearty meals, without any unnecessary fuss.',
+        sah: 'Түргэни уонна минньигэс аһылыгы сыаналыыр дьоҥҥо анаан, туох да наадата суох айдаана суох, суол кытыытыгар баар сымнаҕас кафе.'
+    },
+    
+    'eat_express_address': 
+    { 
+        ru: 'г. Покровск, ул. Ярославского, 45.', 
+        en: '45 Yaroslavskogo St., Pokrovsk.', 
+        sah: 'г. Покровск, ул. Ярославского, 45.' 
+    },
+    
+    'eat_express_hours': 
+    {
+        ru: 'Ежедневно с 08:00 до 22:00.',
+        en: "Every day from 08:00 to 22:00.",
+        sah: 'Күн аайы 08:00 чаастан 22:00 чааска диэри.'
+    },
+
+    'eat_express_contacts': 
+    {
+        ru: '+7 (924) 469-77-57, +7 (924) 463-1487',
+        en: '+7 (924) 469-77-57, +7 (924) 463-1487',
+        sah: '+7 (924) 469-77-57, +7 (924) 463-1487'
+    },
+    
+    'eat_express_kitchen': 
+    { 
+        ru: 'Блюда русской, европейской и восточной кухни', 
+        en: 'Dishes from Russian, European, and Eastern cuisine', 
+        sah: 'Арассыыйа, Европа уонна Илиҥҥи кухнялар астара' 
+    },
+
+    // EAT KYTYL
+
+    'eat_kytyl':      { ru: 'Кафе «Кытыл»',   en: '"Kytyl" Café',     sah: 'Кафе «Кытыл»' },
+    
+    'eat_kytyl_desc': 
+    { 
+        ru: 'Кафе расположена в с. Тумул. Уютное, домашнее кафе с панорамным видом на Ленские Столбы.',
+        en: 'The café is located in the village of Tumul. It is a cozy, home-style café with a panoramic view of the Lena Pillars.',
+        sah: 'Кафе Тумул дэриэбинэтигэр баар. Бу уютнай, дьиэ стиллээх кафе, Лена тирэхтэрин панорамнай көрүҥнээх.'
+    },
+    
+    'eat_kytyl_address': 
+    { 
+        ru: 'Республика Саха (Якутия), Хангаласский улус, с. Тумул, ул. Семилетка 61/1.', 
+        en: 'Republic of Sakha (Yakutia), Khangalas district, s. Tumul, st. Seven-year-old 61/1.', 
+        sah: 'Республика Саха (Якутия), Хангаласский улус, с. Тумул, ул. Семилетка 61/1.' 
+    },
+
+    'eat_kytyl_contacts': 
+    {
+        ru: '8 914-223-20-80',
+        en: '8 914-223-20-80',
+        sah: '8 914-223-20-80'
+    },
+    
+    'eat_kytyl_kitchen': 
+    { 
+        ru: 'Русская и якутская кухня', 
+        en: 'Russian and Yakut cuisine', 
+        sah: 'Русская и якутская кухня' 
+    },
+
+    // EAT MECHTA
+
+    'eat_mechta':      { ru: 'Кафе «Мечта»',   en: '"Mechta" Café',     sah: 'Кафе «Мечта»' },
+    
+    'eat_mechta_desc': 
+    { 
+        ru: 'Придорожное кафе — удобная остановка для тех, кто путешествует по району.',
+        en: 'A roadside café is a convenient stop for those traveling through the area.',
+        sah: 'Суол кытыытыгар баар кафе бу сиргэ айанныыр дьоҥҥо табыгастаах тохтобул буолар.'
+    },
+    
+    'eat_mechta_address': 
+    { 
+        ru: 'Республика Саха (Якутия), Хангаласский улус, Жемконский 2-й наслег.', 
+        en: 'Republic of Sakha (Yakutia), Khangalas district, Zhemkonsky 2nd settlement.', 
+        sah: 'Республика Саха (Якутия), Хангаласский улус, Жемконский 2-й наслег.' 
+    },
+
+    'eat_mechta_contacts': 
+    {
+        ru: '+7 (924) 174-64-41',
+        en: '+7 (924) 174-64-41',
+        sah: '+7 (924) 174-64-41'
+    },
+    
+    'eat_mechta_kitchen': 
+    { 
+        ru: 'Русская и якутская кухня', 
+        en: 'Russian and Yakut cuisine', 
+        sah: 'Русская и якутская кухня' 
+    },
+
+    // EAT ERKEENI
+
+    'eat_erkeeni':      { ru: 'Ресторан «Эркээни»',   en: 'Restaurant "Erkeeni"',     sah: 'Ресторан «Эркээни»' },
+    
+    'eat_erkeeni_desc': 
+    { 
+        ru: 'Ресторан с банкетным залом расположен в г. Покровск. Уютный ресторан с обновленным интерьером подходит для проведение свадеб и торжеств.',
+        en: 'A restaurant with a banquet hall is located in the city of Pokrovsk. This cozy restaurant, featuring an updated interior, is well-suited for hosting weddings and celebrations.',
+        sah: 'Покровскай куоракка банкетнай саалалаах ресторан баар. Бу саҥардыллыбыт салоннаах сымнаҕас эрэстэрээн сыбаайбалары уонна бырааһынньыктары ыытыыга сөп түбэһэр.'
+    },
+    
+    'eat_erkeeni_address': 
+    { 
+        ru: 'Покровск, ул. Притузова, 18, 2 этаж (рядом автовокзал, около 600 м)', 
+        en: 'Pokrovsk, 18 Prituzova St., 2nd floor (near the bus station, about 600 m away)', 
+        sah: 'Покровск, ул. Притузова 18, 2 этаж (район автовокзала, около 600 м)' 
+    },
+
+    'eat_erkeeni_contacts': 
+    {
+        ru: '+7 (924) 568-03-84',
+        en: '+7 (924) 568-03-84',
+        sah: '+7 (924) 568-03-84'
+    },
+    
+    'eat_erkeeni_kitchen': 
+    { 
+        ru: 'Европейская, русская, якутская кухня.', 
+        en: 'European, Russian, and Yakut cuisine.', 
+        sah: 'Европейская, русская, якутская кухня.' 
+    },
+
+    // EAT LENA PILLARS
+
+    'eat_lena_pillars':      { ru: 'Кафе «Ленские Столбы»',   en: '"Lenskiye Stolby" Café',     sah: 'Кафе «Ленские Столбы»' },
+    
+    'eat_lena_pillars_desc': 
+    { 
+        ru: 'Атмосферное кафе в Хангаласском улусе — здесь еда действительно часть впечатления.',
+        en: 'An atmospheric café in the Khangalassky District, where the food is truly part of the overall experience.',
+        sah: 'Атмосферное кафе в Хангаласском улусе — здесь еда действительно часть впечатления.'
+    },
+
+    'eat_lena_pillars_desc_full': 
+    { 
+        ru: 'Атмосферное кафе в Хангаласском улусе — здесь еда действительно часть впечатления. Заведение расположено в главном корпусе турбазы «Ленские столбы» на берегу Лены, прямо напротив национального парка «Ленские столбы»,  обедать можно с видом на главную природную достопримечательсть Якутии.',
+        en: 'An atmospheric café in the Khangalassky District, where the food is truly part of the overall experience. Located in the main building of the "Lenskiye Stolby" (Lena Pillars) tourist complex on the banks of the Lena River—directly across from the Lenskiye Stolby National Park—the café offers diners a view of Yakutia’s premier natural landmark.',
+        sah: 'Атмосферный кафе в Хангаласском районе, где еда действительно часть общего опыта. "Ленский столбы" (Лена столбов) туристическай комплекс сүрүн дьиэтигэр Лена өрүс кытылыгар — Ленский столбы национальнай паарка утары — баар кафе аһыыр дьоҥҥо Якутия бастыҥ айылҕа бэлиэтин көрдөрөр.'
+    },
+    
+    'eat_lena_pillars_address': 
+    { 
+        ru: 'Республика Саха (Якутия), Хангаласский улус, территория Батамай, улица Братьев Строевых, 13/1.', 
+        en: 'Republic of Sakha (Yakutia), Khangalas district, territory Batamay, street Brothers Stroevykh, 13/1.', 
+        sah: 'Республика Саха (Якутия), Хангаласский улус, территория Батамай, улица Братьев Строевых, 13/1.' 
+    },
+
+    'eat_lena_pillars_contacts': 
+    {
+        ru: '8 914-27-90-60',
+        en: '8 914-27-90-60',
+        sah: '8 914-27-90-60'
+    },
+    
+    'eat_lena_pillars_kitchen': 
+    { 
+        ru: 'Европейская и национальная якутская кухня.', 
+        en: 'European and traditional Yakut cuisine.', 
+        sah: 'Европейская и национальная якутская кухня.' 
+    },
+
+    // EAT NOOKAT
+
+    'eat_nookat':      { ru: 'Кафе «Ноокат»',   en: '"Nookat" Café',     sah: 'Кафе «Ноокат»' },
+    
+    'eat_nookat_desc': 
+    { 
+        ru: 'Бюджетное кафе быстрого питания в самом центре Покровска, на 2 этаже ТЦ «Апельсин»',
+        en: 'An affordable fast-food café in the very center of Pokrovsk, located on the 2nd floor of the "Apelsin" shopping center.',
+        sah: '"Апельсин" атыы-эргиэн киинин 2-с этээһигэр баар Покровскай киинигэр баар сыаната табыгастаах фаст-фуд кафе.'
+    },
+    
+    'eat_nookat_address': 
+    { 
+        ru: 'Республика Саха (Якутия), Хангаласский улус, г. Покровск, ул. Притузова, 23.', 
+        en: 'Republic of Sakha (Yakutia), Khangalas district, Pokrovsk, st. Prituzova, 23.', 
+        sah: 'Республика Саха (Якутия), Хангаласский улус, г. Покровск, ул. Притузова, 23. ' 
+    },
+
+    'eat_nookat_hours': 
+    {
+        ru: 'Ежедневно с 09:00 до 21:00.',
+        en: "Every day from 09:00 to 21:00.",
+        sah: 'Күн аайы 09:00 чаастан 21:00 чааска диэри.'
+    },
+
+    'eat_nookat_contacts': 
+    {
+        ru: '+7 999 060-09-93',
+        en: '+7 999 060-09-93',
+        sah: '+7 999 060-09-93'
+    },
+    
+    'eat_nookat_kitchen': 
+    { 
+        ru: 'Восточная кухня, фастфуд.', 
+        en: 'Middle Eastern cuisine, fast food.', 
+        sah: 'Орто Дойду кухнята, түргэн аһылык.' 
+    },
+
+    // EAT NARAADA
+
+    'eat_narada':      { ru: 'Ресторан «Нараада»',   en: 'Restaurant "Naraada"',     sah: 'Ресторан «Нараада»' },
+    
+    'eat_narada_desc': 
+    { 
+        ru: 'Откройте для себя вкус Якутии в ресторане Naraada Village — стильном пространстве в сердце Хангаласского улуса, где северная природа встречается с современной кухней.',
+        en: 'Discover the taste of Yakutia at the Naraada Village restaurant - a stylish space in the heart of the Khangalassky ulus, where northern nature meets modern cuisine.',
+        sah: 'Откройте для себя вкус Якутии в ресторане Naraada Village — стильном пространстве в сердце Хангаласского улуса, где северная природа встречается с современной кухней.'
+    },
+
+    'eat_narada_desc_full': 
+    { 
+        ru: 'Откройте для себя вкус Якутии в ресторане Naraada Village — стильном пространстве в сердце Хангаласского улуса, где северная природа встречается с современной кухней. Ресторан расположен в одноимённом комплексе Naraada Village в посёлке Мохсоголлох — всего в часе езды от Якутска. Интерьер выдержан в природном стиле: в отделке — натуральное дерево и текстиль, в деталях — якутские орнаменты, а в освещении — мягкий тёплый свет. Пространство зонировано так, чтобы каждый гость нашёл свой идеальный уголок: у окна с видом на величавую Лену, на просторной террасе или в уютной нише. Для семей с детьми предусмотрена игровая зона — малыши будут заняты, а родители смогут спокойно насладиться ужином.',
+        en: 'Discover the taste of Yakutia at the Naraada Village restaurant - a stylish space in the heart of the Khangalassky ulus, where northern nature meets modern cuisine. The restaurant is located in the Naraada Village complex of the same name in the village of Mokhsogolloh - just an hour’s drive from Yakutsk. The interior is designed in a natural style: the decoration is natural wood and textiles, the details are Yakut ornaments, and the lighting is soft warm light. The space is zoned so that each guest can find their ideal corner: by the window overlooking the majestic Lena, on the spacious terrace or in a cozy niche. For families with children, there is a play area - the kids will be busy, and parents can enjoy dinner in peace.',
+        sah: 'Откройте вкусы Якутии в стильном ресторане в центре Хангаласского района, где северная дикой встретится современную кухню Naraada Village. Мохсоҕоллох бөһүөлэгэр Нараада нэһилиэгин комплексыгар баар, Якутскайтан массыынанан биир чаас айаннаан иһэн, эрэстэрээн айылҕаҕа олоҕурбут интерьердаах. В дизайн включает натуральный дерево и текстиль, акцентированные традиционными якутскими узорами и мягким, теплым освещением. Миэстэ толкуйдаахтык араарыллыбыт, хас биирдии ыалдьыт сөптөөх миэстэтин булуон сөп: улахан Лена өрүһү көрөр түннүк аттыгар, киэҥ террасаҕа, эбэтэр сымнаҕас муннукка. Оҕолоох ыалларга анаан оонньуур сир баар, онно кыра оҕолор сынньаналлар, оттон төрөппүттэр сынньалаҥ аһылыктаах буолаллар.'
+    },
+    
+    'eat_narada_address': 
+    { 
+        ru: 'Республика Саха (Якутия), Хангаласский улус, пгт Мохсоголлох, ул. Агрохимическая, 6.', 
+        en: 'Republic of Sakha (Yakutia), Khangalas district, pgt Mokhsogollokh, st. Agrochemical, 6.', 
+        sah: 'Республика Саха (Якутия), Хангаласский улус, пгт Мохсоголлох, ул. Агрохимическая, 6.' 
+    },
+
+    'eat_express_hours': 
+    {
+        ru: 'Ежедневно с 12:00 до 22:00, в пятницу и субботу — до 23:00.',
+        en: "Daily from 12:00 to 22:00; on Fridays and Saturdays, until 23:00.",
+        sah: 'Күн аайы 12:00 чаастан 22:00 чааска диэри; бээтинсэҕэ уонна субуотаҕа, 23:00 чааска диэри.'
+    },
+
+    'eat_narada_contacts': 
+    {
+        ru: '8-914-820-03-17',
+        en: '8-914-820-03-17',
+        sah: '8-914-820-03-17'
+    },
+    
+    'eat_narada_kitchen': 
+    { 
+        ru: 'Северные вкусы в современной подаче.', 
+        en: 'Northern flavors with a modern presentation.', 
+        sah: 'Аныгы көрүҥнээх хотугу амтаннар.' 
+    },
+
+    //EAT EXTRAS
 
     'eat_raimuss':      { ru: 'Раймусс',    en: 'Raimuss',    sah: 'Раймусс' },
     'eat_raimuss_desc': { ru: 'Десерты.',   en: 'Desserts.',  sah: 'Десерттар.' },

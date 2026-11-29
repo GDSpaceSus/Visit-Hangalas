@@ -66,8 +66,15 @@ const pagesData = {
 
     eat: renderEatPage,
     'eat-orto-doidu': () => renderEatDetail('eat-orto-doidu'),
-    'eat-raimuss':    () => renderEatDetail('eat-raimuss'),
-    'eat-ramen':      () => renderEatDetail('eat-ramen'),
+    'eat-tekhtur': () => renderEatDetail('eat-tekhtur'),
+    'eat-express': () => renderEatDetail('eat-express'),
+    'eat-kytyl': () => renderEatDetail('eat-kytyl'),
+    'eat-erkeeni': () => renderEatDetail('eat-erkeeni'),
+    'eat-lena_pillars': () => renderEatDetail('eat-lena_pillars'),
+    'eat-nookat': () => renderEatDetail('eat-nookat'),
+    'eat-naraada': () => renderEatDetail('eat-naraada'),
+    //'eat-raimuss':    () => renderEatDetail('eat-raimuss'),
+    //'eat-ramen':      () => renderEatDetail('eat-ramen'),
 
     see: renderSeePage,
     'see-museum-pokrovsk': () => renderSeeDetail('see-museum-pokrovsk'),
