@@ -4,58 +4,153 @@ import { renderDetailPage, card, bindCards } from '../components/detail-page.js'
 const PLACES = [
     {
         id: 'eat-orto-doidu',
-        cardImg: 'images/Yn7gFbgkfCfaLAn7SgONRjzEoPjVHDCx8oZ7Cp51.jpg',
+        cardImg: 'images/орто дойду1.webp',
         nameKey: 'eat_orto_doidu',
         descKey: 'eat_orto_doidu_desc',
-        cuisineKey: 'eat_cuisine_author',
         gallery: {
-            main: 'images/Yn7gFbgkfCfaLAn7SgONRjzEoPjVHDCx8oZ7Cp51.jpg',
+            main: 'images/орто дойду1.webp',
             thumbs: []
         },
         blocks: [
-            { title: `eat_desc_label`, content: 'eat_orto_doidu_desc_full' },
+            { title: `eat_desc_label`, content: 'eat_orto_doidu_desc' },
             { title: `eat_address_label`, content: 'eat_orto_doidu_address' },
             { title: 'eat_hours', content: 'eat_orto_doidu_hours' },
-            { title: 'eat_contacts', content: '+7-914-2-711-227' },
+            { title: 'eat_contacts', content: 'eat_orto_doidu_contacts' },
             { title: 'eat_cuisine', content: 'eat_orto_doidu_kitchen' }
         ]
     },
     {
-        id: 'eat-raimuss',
-        cardImg: 'images/image_26.webp',
-        nameKey: 'eat_raimuss',
-        descKey: 'eat_raimuss_desc',
-        cuisineKey: 'eat_cuisine_confectionery',
+        id: 'eat-tekhtur',
+        cardImg: 'images/техтюр.webp',
+        nameKey: 'eat_tekhtur',
+        descKey: 'eat_tekhtur_desc',
         gallery: {
-            main: 'images/image_26.webp',
+            main: 'images/техтюр.webp',
             thumbs: []
         },
         blocks: [
-            { title: `eat_desc_label`, content: 'eat_raimuss_desc_full' },
-            { title: `eat_address_label`, content: 'eat_raimuss_address' },
-            { title: 'eat_hours', content: 'eat_raimuss_hours' },
-            { title: 'eat_contacts', content: '+7-914-283-50-10' },
-            { title: 'eat_cuisine', content: 'eat_raimuss_kitchen' }
+            { title: `eat_desc_label`, content: 'eat_tekhtur_desc' },
+            { title: `eat_address_label`, content: 'eat_tekhtur_address' },
+            { title: 'eat_hours', content: 'eat_tekhtur_hours' },
+            { title: 'eat_contacts', content: 'eat_tekhtur_contacts' },
+            { title: 'eat_cuisine', content: 'eat_tekhtur_kitchen' }
         ]
     },
     {
-        id: 'eat-ramen',
-        cardImg: 'images/JnH806wX52E4hXRDZg1nj5W0fPFI0vkjCCI-dTg83VqxJlCJSvAjiB48LAbR.jpg',
-        nameKey: 'eat_ramen',
-        descKey: 'eat_ramen_desc',
-        cuisineKey: 'eat_cuisine_korean',
+        id: 'eat-express',
+        cardImg: 'images/экспресс.png',
+        nameKey: 'eat_express',
+        descKey: 'eat_express_desc',
         gallery: {
-            main: 'images/JnH806wX52E4hXRDZg1nj5W0fPFI0vkjCCI-dTg83VqxJlCJSvAjiB48LAbR.jpg',
+            main: 'images/экспресс.png',
             thumbs: []
         },
         blocks: [
-            { title: `eat_desc_label`, content: 'eat_ramen_desc_full' },
-            { title: `eat_address_label`, content: 'eat_ramen_address' },
-            { title: 'eat_hours', content: 'eat_ramen_hours' },
-            { title: 'eat_contacts', content: '+7-914-105-25-35' },
-            { title: 'eat_cuisine', content: 'eat_ramen_kitchen' }
+            { title: `eat_desc_label`, content: 'eat_express_desc' },
+            { title: `eat_address_label`, content: 'eat_express_address' },
+            { title: 'eat_hours', content: 'eat_express_hours' },
+            { title: 'eat_contacts', content: 'eat_express_contacts' },
+            { title: 'eat_cuisine', content: 'eat_express_kitchen' }
         ]
-    }
+    },
+    {
+        id: 'eat-kytyl',
+        cardImg: 'images/XXXL.webp',
+        nameKey: 'eat_kytyl',
+        descKey: 'eat_kytyl_desc',
+        gallery: {
+            main: 'images/XXXL.webp',
+            thumbs: []
+        },
+        blocks: [
+            { title: `eat_desc_label`, content: 'eat_kytyl_desc' },
+            { title: `eat_address_label`, content: 'eat_kytyl_address' },
+            { title: 'eat_contacts', content: 'eat_kytyl_contacts' },
+            { title: 'eat_cuisine', content: 'eat_kytyl_kitchen' }
+        ]
+    },
+    {
+        id: 'eat-mechta',
+        cardImg: 'images/мечта.jfif',
+        nameKey: 'eat_mechta',
+        descKey: 'eat_mechta_desc',
+        gallery: {
+            main: 'images/мечта.jfif',
+            thumbs: []
+        },
+        blocks: [
+            { title: `eat_desc_label`, content: 'eat_mechta_desc' },
+            { title: `eat_address_label`, content: 'eat_mechta_address' },
+            { title: 'eat_contacts', content: 'eat_mechta_contacts' },
+            { title: 'eat_cuisine', content: 'eat_mechta_kitchen' }
+        ]
+    },
+    {
+        id: 'eat-erkeeni',
+        cardImg: 'images/orig.jpg',
+        nameKey: 'eat_erkeeni',
+        descKey: 'eat_erkeeni_desc',
+        gallery: {
+            main: 'images/orig.jpg',
+            thumbs: []
+        },
+        blocks: [
+            { title: `eat_desc_label`, content: 'eat_erkeeni_desc' },
+            { title: `eat_address_label`, content: 'eat_erkeeni_address' },
+            { title: 'eat_contacts', content: 'eat_erkeeni_contacts' },
+            { title: 'eat_cuisine', content: 'eat_erkeeni_kitchen' }
+        ]
+    },
+    {
+        id: 'eat-lena_pillars',
+        cardImg: 'images/ленские столбы1.jfif',
+        nameKey: 'eat_lena_pillars',
+        descKey: 'eat_lena_pillars_desc',
+        gallery: {
+            main: 'images/ленские столбы1.jfif',
+            thumbs: []
+        },
+        blocks: [
+            { title: `eat_desc_label`, content: 'eat_lena_pillars_desc_full' },
+            { title: `eat_address_label`, content: 'eat_lena_pillars_address' },
+            { title: 'eat_contacts', content: 'eat_lena_pillars_contacts' },
+            { title: 'eat_cuisine', content: 'eat_lena_pillars_kitchen' }
+        ]
+    },
+    {
+        id: 'eat-nookat',
+        cardImg: 'images/ноокат.png',
+        nameKey: 'eat_nookat',
+        descKey: 'eat_nookat_desc',
+        gallery: {
+            main: 'images/ноокат.png',
+            thumbs: []
+        },
+        blocks: [
+            { title: `eat_desc_label`, content: 'eat_nookat_desc' },
+            { title: `eat_address_label`, content: 'eat_nookat_address' },
+            { title: 'eat_hours', content: 'eat_nookat_hours' },
+            { title: 'eat_contacts', content: 'eat_nookat_contacts' },
+            { title: 'eat_cuisine', content: 'eat_nookat_kitchen' }
+        ]
+    },
+    {
+        id: 'eat-naraada',
+        cardImg: 'images/нараада2.webp',
+        nameKey: 'eat_narada',
+        descKey: 'eat_narada_desc',
+        gallery: {
+            main: 'images/нараада2.webp',
+            thumbs: []
+        },
+        blocks: [
+            { title: `eat_desc_label`, content: 'eat_narada_desc_full' },
+            { title: `eat_address_label`, content: 'eat_narada_address' },
+            { title: 'eat_hours', content: 'eat_narada_hours' },
+            { title: 'eat_contacts', content: 'eat_narada_contacts' },
+            { title: 'eat_cuisine', content: 'eat_narada_kitchen' }
+        ]
+    },
 ];
 
 export function renderEatPage() {
@@ -65,7 +160,6 @@ export function renderEatPage() {
             img: item.cardImg,
             name: t(item.nameKey),
             desc: t(item.descKey),
-            extra: `🍴 ${t(item.cuisineKey)}`
         })
     ).join('');
 
