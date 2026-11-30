@@ -69,6 +69,7 @@ const pagesData = {
     'eat-tekhtur': () => renderEatDetail('eat-tekhtur'),
     'eat-express': () => renderEatDetail('eat-express'),
     'eat-kytyl': () => renderEatDetail('eat-kytyl'),
+    'eat-mechta': () => renderEatDetail('eat-mechta'),
     'eat-erkeeni': () => renderEatDetail('eat-erkeeni'),
     'eat-lena_pillars': () => renderEatDetail('eat-lena_pillars'),
     'eat-nookat': () => renderEatDetail('eat-nookat'),
