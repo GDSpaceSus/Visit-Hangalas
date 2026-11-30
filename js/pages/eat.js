@@ -55,11 +55,11 @@ const PLACES = [
     },
     {
         id: 'eat-kytyl',
-        cardImg: 'images/XXXL.webp',
+        cardImg: 'images/кытыл.png',
         nameKey: 'eat_kytyl',
         descKey: 'eat_kytyl_desc',
         gallery: {
-            main: 'images/XXXL.webp',
+            main: 'images/кытыл.png',
             thumbs: []
         },
         blocks: [
