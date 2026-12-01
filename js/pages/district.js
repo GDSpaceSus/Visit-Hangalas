@@ -47,7 +47,7 @@ export function renderDistrictPage() {
             <div class="info-block">
                 <h3>${t('district_history_title')}</h3>
                 <p>${t('district_history_text')}</p>
-                <a href="https://museum.yaguo.ru/" target="_blank" rel="noopener" class="more-link">${t('district_history_more')}</a>
+                <a href="https://музей.хангалас.рф" target="_blank" rel="noopener" class="more-link">${t('district_history_more')}</a>
             </div>
 
             <div class="info-block">
