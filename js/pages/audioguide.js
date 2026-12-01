@@ -19,7 +19,7 @@ export function renderAudioPage() {
                 <p style="text-align:center"><b>${t('audio-guide-lena-pillars')}</b></p>
 
                 <p style="text-align:center"><picture>
-                <a href="https://www.izi.travel/ru/0bfb-mesto-sily-lenskie-stolby-chast-2-ekotropa/ru" target="_blank" rel="noopener noreferrer"><img src="images/сердце.jpg" alt="сердце-аудиогид" style="max-width:100%;height:auto;"></a>
+                <a href="https://izi.travel/ru/browse/caff9d46-3b72-40c9-8188-2e0d991b97e5" target="_blank" rel="noopener noreferrer"><img src="images/сердце.jpg" alt="сердце-аудиогид" style="max-width:100%;height:auto;"></a>
                 </picture></p>
                 <p style="text-align:center"><b>${t('audio-guide-industrial')}</b></p>
             </div>
