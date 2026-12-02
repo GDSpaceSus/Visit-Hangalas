@@ -2720,57 +2720,6 @@ export const translations = {
     'see_nikolaev_hours': { ru: 'Вт–Сб 10:00–17:00', en: "Tue–Sat 10:00–17:00", sah: 'Вт–Сб 10:00–17:00' },
     'see_nikolaev_ticket': { ru: 'Вход свободный', en: "Free entry", sah: 'Киирии босхо' },
 
-    //SEE OKTEMSY
-
-    'see_oktemsy':      { ru: 'Краеведческий музей с. Октемцы',   en: 'Oktemtsy Village Local History Museum',     sah: 'Октемцы аатынан краеведческай музей' },
-    'see_oktemsy_desc': { 
-        ru: 'Школьный музей с экспозицией по истории наслега.', 
-        en: "A school museum with an exhibition on the history of the rural settlement.", 
-        sah: 'Нэһилиэк историятын быыстапкалаах оскуола музейа.' },
-    'see_oktemsy_type': { ru: 'Музей', en: "Museum", sah: 'Түмэл' },
-    'see_oktemsy_desc_alt': 
-    { 
-        ru: 'Школьный краеведческий музей с экспозицией по истории Октемского наслега: предметы быта, фотографии, документы, материалы о знаменитых земляках.', 
-        en: "A school local history museum featuring an exhibition on the history of the Oktemsky rural settlement: everyday objects, photographs, documents, and materials about notable local figures.", 
-        sah: 'Оскуола краеведческай мусуойугар Октемскай наслег устуоруйатын быыстапката баар: дьиэҕэ туттуллар тэриллэр, хаартыскалар, докумуоннар, биллэр-көстөр олохтоохтор тустарынан матырыйааллар.' 
-    },
-    'see_oktemsy_address': { ru: 'Хангаласский улус, с. Октемцы, ул. Школьная, д. 1.', en: "Khangalassky District, Oktemtsy village, Shkolnaya St., 1.", sah: 'Хангаласскай улуус, Октемцы нэһилиэгэ, Школьнай уулусса, дьиэ 1.' },
-    'see_oktemsy_tickets': { ru: 'По предварительной договорённости (школьный музей).', en: "By prior arrangement (school museum).", sah: 'Эрдэттэн сөбүлэһии быһыытынан (оскуола музейа).' },
-
-    //SEE ULAKHAN
-
-    'see_ulakhan':      { ru: 'Краеведческий музей с. Улахан-Ан',   en: 'Local History Museum Ulakhan-An',     sah: 'Краеведческий музей с. Улахан-Ан' },
-    'see_ulakhan_desc': { 
-        ru: 'Сельский музей истории и культуры.', 
-        en: "Rural Museum of History and Culture.", 
-        sah: 'Тыа сирин историятын уонна култууратын музейа.' },
-    'see_ulakhan_type': { ru: 'Музей', en: "Museum", sah: 'Түмэл' },
-    'see_ulakhan_desc_alt': 
-    { 
-        ru: 'Сельский краеведческий музей с экспозицией по истории и культуре Улахан-Анского наслега.', 
-        en: "A rural local history museum featuring an exhibition on the history and culture of the Ulakhan-An rural settlement (nasleg).", 
-        sah: 'Сельский краеведческий музей с экспозицией по истории и культуре Улахан-Анского наслега.' 
-    },
-    'see_ulakhan_address': { ru: 'Хангаласский улус, с. Улахан-Ан.', en: "Khangalassky ulus, village. Ulakhan-An.", sah: 'Хангаласский улус, с. Улахан-Ан.' },
-    'see_ulakhan_tickets': { ru: 'По предварительной договорённости.', en: "By prior arrangement.", sah: 'Эрдэттэн сөбүлэһии быһыытынан.' },
-
-    //SEE DANILOV
-
-    'see_danilov':      { ru: 'Литературный музей С.П. Данилова',   en: 'Literary Museum S.P. Danilova',     sah: 'Литературнай музей Данилова С.П.' },
-    'see_danilov_desc': { 
-        ru: 'Посвящён народному писателю Якутии Софрону Петровичу Данилову.', 
-        en: "Dedicated to the people's writer of Yakutia Sofron Petrovich Danilov.", 
-        sah: 'Посвящен народному писателю Якутии Софрон Петрович Данилову.' },
-    'see_danilov_type': { ru: 'Музей', en: "Museum", sah: 'Түмэл' },
-    'see_danilov_desc_alt': 
-    { 
-        ru: 'Литературный музей, посвящённый народному писателю Якутии Софрону Петровичу Данилову. Экспозиция включает рукописи, личные вещи, фотографии.', 
-        en: "A literary museum dedicated to the People’s Writer of Yakutia, Sofron Petrovich Danilov. The exhibition includes manuscripts, personal belongings, and photographs.", 
-        sah: 'Литературный музей, посвященный якутскому писателю Софрону Петровичу Данилову. Быыстапкаҕа илиинэн суруйуулар, тус мал-сал, хаартыскалар бааллар.' 
-    },
-    'see_danilov_address': { ru: 'Хангаласский улус, с. Улахан-Ан.', en: "Khangalassky ulus, village. Ulakhan-An.", sah: 'Хангаласский улус, с. Улахан-Ан.' },
-    'see_danilov_hours': { ru: 'Вт–Сб 10:00–17:00', en: "Tue–Sat 10:00–17:00", sah: 'Вт–Сб 10:00–17:00' },
-
     //BACK TO SEE
 
     'back_to_see': { ru: '← Назад к «Что посмотреть»', en: '← Back to "What to See"', sah: '← «Тугу көрөргө»' },

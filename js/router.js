@@ -84,9 +84,6 @@ const pagesData = {
     'see-ordzhonikidze':   () => renderSeeDetail('see-ordzhonikidze'),
     'see-elanka':          () => renderSeeDetail('see-elanka'),
     'see-nikolaev':        () => renderSeeDetail('see-nikolaev'),
-    'see-oktemtsy':        () => renderSeeDetail('see-oktemtsy'),
-    'see-ulakhan-an':      () => renderSeeDetail('see-ulakhan-an'),
-    'see-danilov':         () => renderSeeDetail('see-danilov')
 };
 
 onNavigate(pageId => {
