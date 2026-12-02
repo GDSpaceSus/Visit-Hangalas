@@ -106,54 +106,6 @@ const PLACES = [
             { title: 'see_tickets', content: 'see_nikolaev_ticket' }
         ]
     },
-    {
-        id: 'see-oktemtsy',
-        cardImg: 'images/image_33.webp',
-        gallery: {
-            main: 'images/image_33.webp',
-            thumbs: []
-        },
-        nameKey: 'see_oktemsy',
-        descKey: 'see_oktemsy_desc',
-        typeKey: 'see_oktemsy_type',
-        blocks: [
-            { title: 'see_description', content: 'see_oktemsy_desc_alt' },
-            { title: 'see_address', content: 'see_oktemsy_address' },
-            { title: 'see_tickets', content: 'see_oktemsy_tickets' }
-        ]
-    },
-    {
-        id: 'see-ulakhan-an',
-        cardImg: 'images/10d18276-7d25-4402-9188-5a7756fbea08.jpg',
-        gallery: {
-            main: 'images/10d18276-7d25-4402-9188-5a7756fbea08.jpg',
-            thumbs: []
-        },
-        nameKey: 'see_ulakhan',
-        descKey: 'see_ulakhan_desc',
-        typeKey: 'see_ulakhan_type',
-        blocks: [
-            { title: 'see_description', content: 'see_ulakhan_desc_alt' },
-            { title: 'see_address', content: 'see_ulakhan_address' },
-            { title: 'see_tickets', content: 'see_ulakhan_tickets' }
-        ]
-    },
-    {
-        id: 'see-danilov',
-        cardImg: 'images/image_35.webp',
-        gallery: {
-            main: 'images/image_35.webp',
-            thumbs: []
-        },
-        nameKey: 'see_danilov',
-        descKey: 'see_danilov_desc',
-        typeKey: 'see_danilov_type',
-        blocks: [
-            { title: 'see_description', content: 'see_danilov_desc_alt' },
-            { title: 'see_address', content: 'see_danilov_address' },
-            { title: 'see_hours', content: 'see_danilov_hours' }
-        ]
-    }
 ];
 
 export function renderSeePage() {
